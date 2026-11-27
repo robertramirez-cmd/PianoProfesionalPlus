@@ -1,5 +1,5 @@
 PIANO PROFESIONAL PLUS
-Version: 5.1
+Version: 5.3
 Desarrollado por: R0
 Plataforma: Windows
 
