@@ -1,0 +1,219 @@
+PIANO PROFESIONAL PLUS
+Version: 5.1
+Desarrollado por: R0
+Plataforma: Windows
+
+
+
+1. DESCRIPCION GENERAL
+
+Piano Profesional Plus es una estacion de trabajo musical accesible para Windows.
+Combina piano, sintetizadores, caja de ritmos, sampler propio, efectos en tiempo real,
+grabacion, partituras, MIDI y control por mando, con voz guia para usar el programa
+sin necesidad de mirar la pantalla.
+
+Puedes tocar con el teclado del ordenador, con un teclado MIDI o con un mando
+(gamepad). El mando se usa solo para efectos y expresion: no graba, no reproduce,
+no importa, no exporta y no abre menus.
+
+La documentacion para el usuario es este archivo leeme.txt y licencia.txt.
+El programa no incluye codigo fuente.
+
+
+
+2. NOVEDADES Y CARACTERISTICAS
+
+MOTOR DE SONIDO HIBRIDO
+- Piano y sintetizadores internos: sinusoidal, triangular, cuadrada, diente de sierra,
+  pulso, organo, electronico y EDM.
+- Sampler personalizado: carga tus propios archivos .wav, .ogg o .mp3 y tocalos
+  desde el teclado.
+- SoundFonts (.sf2) e instrumentos .sfz: puedes anadir tus propios bancos.
+- Pitch bend con el mouse o con el stick izquierdo del mando, con seguro y retencion.
+
+CAJA DE RITMOS
+- Patrones: metronomo, rock, techno, pop y variantes.
+- Cambio de patron, BPM y fuente de sonido del ritmo.
+
+SUITE DE EFECTOS "ULTRA FX" (22 efectos)
+- Ninguno, vibrato, tremolo, phaser, flanger, chorus, distortion, reverb, eco, radio,
+  bit crush, reverse, autopan, ring mod, wah wah, octave fuzz, sidechain, pingpong,
+  downsample, tape stop, glitch y formant.
+- Dos ranuras independientes A y B. START/GUIDE del mando las intercambia.
+- Siete perfiles por genero: neutro, electronica, jazz, rock, pop, reggaeton y trap.
+  El perfil neutro deja el sonido original sin efectos ni vibrato forzado.
+
+GRABACION, MIDI Y PARTITURAS
+- Grabacion multiinstrumento con canal, banco, programa y velocity por nota.
+- Exportacion e importacion MIDI, partituras TXT version 2 e importacion de PDF
+  con texto seleccionable.
+- Exportacion a WAV sin saturacion: solo aplica los efectos activos y corta las notas
+  en su punto real de parada.
+- Reproduccion de partituras largas con cache de eventos.
+
+IDIOMAS Y VOZ
+- Espanol, ingles y aleman completos en voz, menus, pantalla y mensajes.
+- Voz SAPI5 que avisa cada cambio y puede interrumpirse al cambiar rapidamente de menu.
+
+ACTUALIZACIONES
+- Buscar Actualizacion descarga solo el ejecutable compilado desde el repositorio
+  fijo del programa, verifica tamano, cabecera y SHA-256, pide confirmacion por voz,
+  guarda una copia .bak y reinicia.
+
+
+
+3. MAPA DE CONTROLES
+
+TECLAS MUSICALES (TECLADO PC)
+OCTAVA PRINCIPAL (melodia / mano derecha):
+- Blancas: Q, W, E, R, T, Y, U, I
+- Negras: 2, 3, 5, 6, 7
+
+OCTAVA SECUNDARIA (bajos / mano izquierda):
+- Blancas: A, S, D, F, G, H, J, K, L
+- Negras: Z, X, V, B, N
+
+CONTROLES DE FUNCION
+- F1: Exportar partitura TXT.
+- Ctrl+F1: Importar grabacion MIDI.
+- F2: Grabar / detener grabacion.
+- Ctrl+F2: Exportar grabacion MIDI.
+- F3: Reproducir / detener reproduccion.
+- Ctrl+F3: Aplicar el instrumento actual a toda la grabacion.
+- F4: Exportar audio WAV.
+- Ctrl+F4: Convertir la pista de fondo a MIDI.
+- F5: Importar partitura TXT o PDF.
+- F6: Cambiar la fuente de sonido del ritmo.
+- F7: Importar pista de fondo WAV/OGG.
+- Ctrl+F7: Borrar la pista de fondo.
+- F8: Iniciar / detener el ritmo.
+- F9: Cambiar el patron ritmico.
+- F10: Asistente guiado de calibracion del mando.
+- Ctrl+F10: Mostrar u ocultar el diagnostico del mando.
+- Ctrl+F9: Cambiar el perfil del mando.
+- F11: Cambiar el modo de auto-acorde.
+- F12: Activar / desactivar el looper.
+- Ctrl+F12: Activar / desactivar el arpegiador.
+- Tab: Cambiar de efecto.
+- Flechas izquierda/derecha: cambiar instrumento global.
+- Ctrl+flechas: cambiar sonido de una octava.
+- Flechas arriba/abajo: subir o bajar octava.
+- Ctrl+arriba/abajo: preset SoundFont anterior o siguiente.
+- Shift (izquierda o derecha): pedal de sustain.
+- Espacio: seguro de tono; congela el pitch actual.
+- Insert / Supr: subir o bajar BPM.
+- Inicio / Fin: subir o bajar el ataque.
+- RePag / AvPag: subir o bajar el release.
+- Alt izquierdo o derecho: abrir o cerrar el menu.
+- Esc: salir; responde S para si o N para no.
+- Dentro del menu: arriba/abajo navegan, Enter ejecuta, Esc cierra o retrocede.
+
+MOUSE
+Mantener pulsado el boton izquierdo controla el pitch bend segun la altura del cursor.
+Arriba sube el tono y abajo lo baja. No se puede tocar con el mouse.
+
+MANDO (SOLO EFECTOS Y EXPRESSION)
+- Stick izquierdo horizontal: pitch retenido. L3 lo bloquea y R3 lo reinicia.
+- Stick izquierdo vertical: sube o baja los semitonos del pitch de uno en uno, de 1 a 24.
+  Al soltarlo el valor se queda fijo en el semitono elegido.
+- L2 / R2: bajar o subir el volumen de cada nota, de 0 a 100 por ciento.
+  Nunca cambian el volumen maestro.
+- Stick derecho X: parametro principal del efecto activo.
+- Stick derecho Y: frecuencia LFO del efecto. Nunca es volumen.
+- A / Cruz: pedal de sustain mientras se mantiene.
+- B / Circulo: siguiente efecto de la ranura activa.
+- X / Cuadrado: activar o desactivar el efecto.
+- Y / Triangulo: restaurar parametros del efecto.
+- L1 / R1: bajar o subir la cantidad de reverb con paso fino.
+- Cruceta: cambiar efecto o intensidad.
+- START / GUIDE: intercambiar ranuras A y B.
+- BACK mantenido mas START / GUIDE: siguiente perfil por genero.
+- BACK / SELECT: anunciar el estado actual por voz.
+
+
+
+4. CONTROL DE EFECTOS EN TIEMPO REAL
+
+Cada ranura (A y B) recuerda su efecto, si esta activo y sus parametros.
+Los parametros se ajustan con el teclado o con el mando mientras tocas.
+
+- P / O: frecuencia LFO, subir o bajar.
+- Punto / coma: profundidad, subir o bajar.
+- M / guion: realimentacion, subir o bajar.
+- Mas / barra inversa: distorsion, subir o bajar.
+- 9 / 0: bit crush, subir o bajar.
+- Sombrero / acento: eco, mas o menos repeticiones.
+- 4 / 1: eco, mas o menos decaimiento.
+- Corchetes: frecuencia del filtro, subir o bajar.
+- Punto y coma / barra: Q del filtro, subir o bajar.
+
+El efecto "none" y el perfil neutro no aplican modificacion alguna: no envian
+vibrato ni reverb a los SoundFonts. Solo se aplica un efecto cuando tu lo seleccionas
+o lo activas explicitamente.
+
+
+
+5. GUIA PARA SAMPLER Y SOUNDFONTS
+
+Para usar tus propios sonidos:
+1. Pulsa F10 si quieres calibrar el mando, o usa el menu "Cargar Carpeta de Samples".
+2. Selecciona una carpeta con archivos .wav, .ogg o .mp3.
+3. El programa intenta detectar la nota por el nombre del archivo, por ejemplo
+   "808_base_C4.wav". Si no la detecta, asigna los archivos en orden.
+4. Para anadir bancos SoundFont .sf2 o instrumentos .sfz, usa el menu
+   "Anadir Instrumento Externo".
+
+Tus sonidos y preferencias se guardan para la proxima vez. El archivo de ajustes
+esta en la carpeta de datos PianoProfesional_Data, dentro de Documentos.
+
+
+
+6. CONSEJOS DE ACCESIBILIDAD Y USO OPTIMO
+
+- La voz guia anuncia instrumentos, efectos, menu, grabaciones y estado del mando.
+- Con NVDA o JAWS, deja que la voz del programa termine antes de dar la siguiente
+  orden; al cambiar de menu la voz se interrumpe sola.
+- Si usas lector de pantalla, el menu se recorre con las flechas y Enter confirma.
+- Para mejor respuesta, evita otros programas de audio pesados en segundo plano.
+- El mando anuncia su conexion por voz y puede vibrar segun la intensidad configurada
+  en el menu, de 0 a 100 por ciento.
+- Este archivo y licencia.txt estan incluidos para que puedas leerlos sin abrir
+  ningun documento de desarrollador.
+
+
+
+7. SOLUCION DE PROBLEMAS FRECUENTES (FAQ)
+
+P: El programa no emite sonido al iniciar.
+R: Revisa el volumen de Windows y que la carpeta piano_sounds este junto al ejecutable.
+
+P: No encuentro el archivo WAV exportado.
+R: Lo guarda en la carpeta de datos PianoProfesional_Data, dentro de Documentos,
+   con nombre grabacion_full_fecha.wav.
+
+P: El WAV suena con vibrato aunque no seleccione ese efecto.
+R: Ya no ocurre: el vibrato y el reverb solo se aplican cuando el efecto esta activo.
+   Comprueba ademas que no tengas seleccionada la ranura A o B con vibrato.
+
+P: Al soltar el stick izquierdo vertical el tono se mueve solo.
+R: Ahora el semitono queda retenido. Si quieres volver al centro, pulsa R3.
+
+P: Como actualizo el programa?
+R: Abre el menu y elige "Buscar Actualizacion". El programa descargara solo el
+   ejecutable y te pedira confirmacion antes de instalarlo.
+
+P: Puedo compartir o vender el programa?
+R: No. Lee licencia.txt: el uso es personal o educativo y no permite redistribucion.
+
+
+
+8. REQUISITOS DEL SISTEMA
+
+- SO: Windows 10 / 11.
+- CPU: Dual Core 2.0 GHz o superior.
+- RAM: 4 GB minimo, 8 GB recomendado si usas muchos samples.
+- Audio: tarjeta de sonido compatible con DirectX.
+- Opcional: teclado MIDI, mando gamepad y lector de pantalla.
+
+Copyright 2026 Desarrollado por R0.
+Hecho para musicos, accesible para todos.

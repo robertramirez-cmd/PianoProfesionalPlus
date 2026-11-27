@@ -1,0 +1,24 @@
+PIANO Profesional Plus VY R0
+© 2025 R0. Todos los derechos reservados.
+1. PROPIEDAD
+Este software, incluyendo su código fuente, diseño, funcionalidades, y la documentación asociada (en adelante, "el Software"), es propiedad exclusiva de R0 (creador y propietario de la marca "R0") y está protegido por las leyes chilenas de derechos de autor y propiedad intelectual, incluida la Ley N° 17.336 sobre Propiedad Intelectual.
+2. USO PERMITIDO
+Se concede al usuario final (en adelante, "el Licenciatario") una licencia no exclusiva, no transferible y revocable para utilizar el Software únicamente en un entorno personal o educativo, bajo las siguientes condiciones:
+Uso Personal: El Licenciatario puede instalar y ejecutar el Software en sus dispositivos personales.
+Uso Educativo: Instituciones educativas pueden utilizarlo con fines didácticos, siempre que no se redistribuya, se altere el aviso de copyright ni se utilice para fines de lucro directo.
+3. RESTRICCIONES
+El Licenciatario NO puede:
+Distribuir, vender, alquilar o sublicenciar el Software a terceros.
+Modificar, descompilar, realizar ingeniería inversa o desensamblar el código fuente.
+Utilizar el Software con fines comerciales o de lucro sin autorización expresa por escrito de R0.
+Eliminar o alterar avisos de copyright, marcas registradas o derechos de autor.
+4. PROHIBICIÓN DE REDISTRIBUCIÓN
+El Software NO es de código abierto y NO puede ser redistribuido, publicado o compartido en plataformas públicas o privadas (incluyendo, pero no limitado a, GitHub, GitLab, SourceForge, o cualquier otro sitio de intercambio de código o software) sin permiso explícito y documentado de R0. Cualquier intento de redistribución no autorizada será considerado una violación grave de esta licencia y puede resultar en acciones legales bajo la legislación aplicable.
+5. GARANTÍA Y RESPONSABILIDAD
+El Software se proporciona "TAL CUAL", sin garantías de ningún tipo, expresas o implícitas. R0 no será responsable por daños directos, indirectos, incidentales o consecuentes derivados del uso o incapacidad de uso del Software.
+6. TERMINACIÓN
+R0 se reserva el derecho de revocar esta licencia en cualquier momento si el Licenciatario incumple los términos establecidos. En tal caso, el usuario debe cesar inmediatamente el uso del Software y destruir todas las copias en su poder.
+7. LEGISLACIÓN APLICABLE
+Esta licencia se rige por las leyes de la República de Chile y cualquier disputa estará sujeta a la jurisdicción de los tribunales competentes en la ciudad de Santiago.
+ 
+© 2025 al infinito. R0 - Todos los derechos reservados.
